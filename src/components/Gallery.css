@@ -1,0 +1,271 @@
+.gallery-section {
+  padding: 60px 20px;
+  background-color: #f6f1e7; /* soft camel tone */
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-heading h2 {
+  font-size: 36px;
+  color: #8b623a;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.section-heading p {
+  font-size: 16px;
+  color: #5e4b3c;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* === Apartment Grid === */
+.apartment-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* === Card === */
+.apartment-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s ease;
+  width: 90%;
+  margin: 0 auto;
+  position: relative;
+}
+
+.apartment-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* === Image Container & Image === */
+.img-container {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+}
+
+.apt-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  display: block;
+}
+
+.apartment-card:hover .apt-img {
+  transform: scale(1.08);
+}
+
+/* === Details Overlay (Glassmorphism) === */
+.apt-details-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 20px;
+  transform: translateY(100%);
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-top: 1px solid rgba(255,255,255,0.4);
+}
+
+.apt-details-overlay.show {
+  transform: translateY(0);
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px dashed rgba(139, 98, 58, 0.3);
+  font-size: 14px;
+  color: #5e4b3c;
+}
+
+.detail-item:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.detail-icon {
+  color: #8b623a;
+  margin-right: 12px;
+  font-size: 18px;
+  min-width: 20px;
+}
+
+.detail-item span {
+  flex-grow: 1;
+}
+
+.detail-item strong {
+  font-weight: 600;
+  color: #3e2f20;
+}
+
+/* === Card Content === */
+.card-content {
+  padding: 20px;
+  text-align: left;
+}
+
+.card-content h4 {
+  font-size: 20px;
+  margin: 0 0 20px 0;
+  color: #2c241b;
+  font-weight: 700;
+}
+
+.buttons-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.view-details-btn,
+.book-btn {
+  padding: 12px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  width: 50%;
+  text-align: center;
+  font-size: 14px;
+}
+
+.view-details-btn {
+  background: transparent;
+  color: #8b623a;
+  border: 1px solid #8b623a;
+}
+
+.view-details-btn:hover {
+  background: #fdfaf7;
+  color: #734e2e;
+}
+
+.book-btn {
+  background: linear-gradient(135deg, #a47148, #8b623a);
+  color: white;
+  border: none;
+  box-shadow: 0 4px 15px rgba(139, 98, 58, 0.3);
+}
+
+.book-btn:hover {
+  background: linear-gradient(135deg, #8b623a, #734e2e);
+  box-shadow: 0 6px 20px rgba(139, 98, 58, 0.4);
+}
+
+/* === RESPONSIVE BREAKPOINTS === */
+
+/* Medium screens: 2 cards per row */
+@media (max-width: 1024px) {
+  .apartment-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .apt-img {
+    height: 220px;
+  }
+
+  .apartment-card {
+    width: 95%;
+  }
+}
+
+/* Small screens: 2 per row, smaller cards */
+@media (max-width: 768px) {
+  .apartment-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .apt-img {
+    height: 180px;
+  }
+
+  .apartment-card {
+    padding: 10px;
+    width: 100%;
+  }
+
+  .view-details-btn,
+  .book-btn {
+    padding: 8px 10px;
+    font-size: 14px;
+  }
+
+  .apartment-card h4 {
+    font-size: 16px;
+  }
+
+  .apt-details {
+    font-size: 13px;
+    padding: 0 8px;
+  }
+
+  .buttons-row {
+    gap: 8px;
+  }
+}
+
+/* Extra small screens: 1 card per row */
+@media (max-width: 500px) {
+  .apartment-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .apt-img {
+    height: 170px;
+  }
+
+  .apartment-card {
+    width: 100%;
+  }
+
+  .section-heading h2 {
+    font-size: 28px;
+  }
+
+  .section-heading p {
+    font-size: 14px;
+  }
+
+  .apt-details {
+    font-size: 13px;
+    padding: 0 6px;
+  }
+
+  /* Stack buttons vertically on small screens */
+  .buttons-row {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .view-details-btn,
+  .book-btn {
+    width: 100%;
+    font-size: 14px;
+  }
+}

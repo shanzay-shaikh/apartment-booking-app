@@ -1,0 +1,80 @@
+.contact-section {
+  padding: 80px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  position: relative;
+}
+
+.contact-overlay {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: rgba(255, 245, 230, 0.95); /* light camel overlay */
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+.contact-overlay h3 {
+  font-size: 32px;
+  color: #a67c52;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input,
+textarea {
+  padding: 12px;
+  border: 1px solid #d2bba0;
+  border-radius: 6px;
+  font-size: 16px;
+  background-color: #fffaf3;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+button {
+  background-color: #a67c52;
+  color: white;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #8b623a;
+}
+
+/* === Responsive Styling === */
+@media (max-width: 600px) {
+  .contact-section {
+    padding: 60px 15px;
+  }
+
+  .contact-overlay {
+    padding: 25px 20px;
+    border-radius: 8px;
+  }
+
+  .contact-overlay h3 {
+    font-size: 24px;
+  }
+
+  input,
+  textarea {
+    font-size: 15px;
+    padding: 10px;
+  }
+
+  button {
+    font-size: 15px;
+    padding: 10px;
+  }
+}

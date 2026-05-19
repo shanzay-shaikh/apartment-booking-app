@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Open+Sans&display=swap');
+
+.testimonials {
+  background-color: #f5e9dc; /* soft camel base */
+  padding: 70px 20px;
+  text-align: center;
+  margin-top: 0px;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.testimonials h4 {
+  font-size: 3rem;
+  color: #8b5e3c;
+  margin-bottom: 50px;
+  font-family: 'Playfair Display', serif;
+}
+
+/* === Card Container === */
+.testimonial-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* === Individual Card === */
+.testimonial-card {
+  background-color: #fff;
+  border: 3px solid #c19a6b; /* camel tone border */
+  border-radius: 15px;
+  padding: 30px;
+  max-width: 380px;
+  width: 100%;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease, box-shadow 0.3s ease;
+  animation: fadeInUp 0.8s ease both;
+}
+
+/* === Card Hover Effect === */
+.testimonial-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* === Feedback Text === */
+.feedback {
+  font-style: italic;
+  font-size: 1.2rem;
+  color: #5c4325;
+  line-height: 1.6;
+}
+
+/* === Client Name === */
+.client-name {
+  margin-top: 18px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #8b5e3c;
+}
+
+/* === Fade In Animation === */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === Responsive Breakpoints === */
+@media (max-width: 1024px) {
+  .testimonial-card {
+    max-width: 320px;
+    padding: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .testimonials h4 {
+    font-size: 2.2rem;
+  }
+
+  .testimonial-cards {
+    gap: 20px;
+  }
+
+  .testimonial-card {
+    padding: 20px;
+    max-width: 90%;
+  }
+
+  .feedback {
+    font-size: 1rem;
+  }
+
+  .client-name {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .testimonial-card {
+    padding: 18px;
+    max-width: 100%;
+  }
+
+  .testimonials h4 {
+    font-size: 1.8rem;
+  }
+
+  .feedback {
+    font-size: 0.95rem;
+  }
+
+  .client-name {
+    font-size: 0.95rem;
+  }
+}

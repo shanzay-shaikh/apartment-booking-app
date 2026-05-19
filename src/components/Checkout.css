@@ -1,0 +1,316 @@
+/* === Overlay === */
+.checkout-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+  overflow: hidden;
+  z-index: 1000;
+}
+
+/* === Main Box === */
+.checkout-box {
+  background-color: #fffaf0;
+  color: #5c3a21;
+  padding: 30px;
+  border-radius: 18px;
+  width: 90%;
+  max-width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  position: relative;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+/* === Scrollbar Styling for box === */
+.checkout-box::-webkit-scrollbar {
+  width: 6px;
+}
+.checkout-box::-webkit-scrollbar-thumb {
+  background-color: #deb887;
+  border-radius: 4px;
+}
+
+/* === Close Button === */
+.close-btn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background-color: #a0522d;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.close-btn:hover {
+  background-color: #8b4513;
+}
+
+/* === Headings === */
+.checkout-box h2,
+.checkout-box h3 {
+  margin-top: 0;
+  text-align: center;
+  color: #4b2e1a;
+}
+
+/* === Toggle Button === */
+.toggle-list-btn {
+  display: block;
+  margin: 10px auto 20px;
+  background-color: #8b4513;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background-color 0.3s;
+}
+.toggle-list-btn:hover {
+  background-color: #a0522d;
+}
+
+/* === Booking Actions (CSV & Clear) === */
+.booking-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+.csv-btn,
+.clear-btn {
+  padding: 8px 14px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+}
+.csv-btn {
+  background-color: #4b7c3b;
+}
+.csv-btn:hover {
+  background-color: #3e6c30;
+}
+.clear-btn {
+  background-color: #b22222;
+}
+.clear-btn:hover {
+  background-color: #8b0000;
+}
+
+/* === Booking List === */
+.booking-history {
+  background-color: #fdf5e6;
+  padding: 10px 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  flex: 1;
+  overflow-y: auto;
+  max-height: 300px;
+}
+
+/* === Scrollbar Styling for Booking List === */
+.booking-history::-webkit-scrollbar {
+  width: 6px;
+}
+.booking-history::-webkit-scrollbar-thumb {
+  background-color: #d2b48c;
+  border-radius: 4px;
+}
+.booking-history::-webkit-scrollbar-track {
+  background-color: #fdf5e6;
+}
+.booking-history {
+  scrollbar-width: thin;
+  scrollbar-color: #d2b48c #fdf5e6;
+}
+
+/* === Individual Booking Entry === */
+.booking-entry {
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #deb887;
+}
+.booking-entry p {
+  margin: 4px 0;
+}
+.booking-entry ul {
+  padding-left: 16px;
+  margin-top: 6px;
+}
+.cancel-btn {
+  margin-top: 8px;
+  background-color: #d2691e;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.cancel-btn:hover {
+  background-color: #a0522d;
+}
+
+/* === Form === */
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+  padding: 10px;
+}
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+.booking-form label {
+  font-weight: 600;
+  color: #5c3a21;
+  margin-bottom: 6px;
+  font-size: 15px;
+}
+.booking-form input,
+.booking-form select {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #deb887;
+  background-color: #fff;
+  font-size: 15px;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+.booking-form input:focus,
+.booking-form select:focus {
+  border-color: #a0522d;
+  outline: none;
+}
+
+/* === Confirm Button === */
+.submit-btn {
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #5c3a21;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.submit-btn:hover {
+  background-color: #3e2916;
+}
+
+/* === Cart Item List === */
+.checkout-box ul {
+  padding: 0;
+  list-style: none;
+  margin: 15px 0;
+}
+.checkout-box ul li {
+  background-color: #f5deb3;
+  margin-bottom: 8px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: 500;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* === Search Bar === */
+.search-bar {
+  width: 100%;
+  padding: 10px;
+  margin: 12px 0;
+  border-radius: 8px;
+  border: 1px solid #deb887;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+/* === Responsive Fixes for Small Screens === */
+@media (max-width: 600px) {
+  .checkout-overlay {
+    align-items: center;
+    padding: 20px 10px;
+  }
+
+  .checkout-box {
+    padding: 20px;
+    border-radius: 14px;
+    width: 95%;
+    max-height: 95vh;
+  }
+
+  .close-btn {
+    width: 28px;
+    height: 28px;
+    font-size: 14px;
+  }
+
+  .submit-btn,
+  .toggle-list-btn,
+  .csv-btn,
+  .clear-btn,
+  .cancel-btn {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+
+  .booking-form input,
+  .booking-form select {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+
+  .search-bar {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .booking-actions {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+.cart-apartment-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.cancel-btn {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 4px 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.cancel-btn:hover {
+  background-color: #c0392b;
+}

@@ -1,0 +1,165 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #0a3d62;
+  color: white;
+}
+
+.navbar h2 {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.navbar ul li {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.navbar ul li:hover {
+  color: #82ccdd;
+}
+
+/* Hero Section */
+.hero-section {
+  background: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c') no-repeat center center/cover;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero-section h1 {
+  font-size: 60px;
+  line-height: 1.2;
+  background-color: rgba(0,0,0,0.5);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Features Section */
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 60px 40px;
+  background-color: #f1f2f6;
+}
+
+.feature {
+  width: 30%;
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.feature h3 {
+  margin-bottom: 15px;
+  color: #0a3d62;
+}
+
+.feature p {
+  color: #576574;
+}
+
+/* Apartments Section */
+.apartments {
+  padding: 60px 40px;
+  background-color: #ffffff;
+}
+
+.apartments h2 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #0a3d62;
+}
+
+.apartment-list {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.apartment {
+  width: 300px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  background-color: #f9f9f9;
+}
+
+.apartment img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.apartment h3 {
+  padding: 10px 15px 0;
+  font-size: 22px;
+  color: #0a3d62;
+}
+
+.apartment p {
+  padding: 0 15px 15px;
+  color: #576574;
+}
+
+/* Gallery Section */
+.gallery {
+  padding: 60px 40px;
+  background-color: #f1f2f6;
+}
+
+.gallery h2 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 30px;
+  color: #0a3d62;
+}
+
+.gallery-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.gallery-images img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+.footer {
+  background-color: #0a3d62;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
